@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3813-smallest-palindromic-rearrangement-ii](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/3813-smallest-palindromic-rearrangement-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3859-maximum-product-of-two-digits](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/3859-maximum-product-of-two-digits) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
 | [3886-sum-of-sortable-integers](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/3894-traffic-signal-color) |
 | [3918-check-divisibility-by-digit-sum-and-product](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/3918-check-divisibility-by-digit-sum-and-product) |
 | [3995-gcd-of-odd-and-even-sums](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/3995-gcd-of-odd-and-even-sums) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/4242-sum-of-gcd-of-formed-pairs) |
@@ -355,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/3360-stone-removal-game) |
 | [3811-reverse-degree-of-a-string](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/3811-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/3894-traffic-signal-color) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/imtiyazkhan03/DSA_Questions/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 ## Binary Search
 |  |
